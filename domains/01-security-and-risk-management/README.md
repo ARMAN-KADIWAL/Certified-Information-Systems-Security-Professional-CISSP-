@@ -1,6 +1,6 @@
 # Domain 01 — Security and Risk Management
 
-**Status: In progress.** One lab implementation is recorded; the full domain is not complete.
+**Status: In progress.** Two lab implementations are recorded; the full domain is not complete.
 
 ## Learning focus
 
@@ -23,6 +23,8 @@ Use only your own systems or explicitly authorized lab environments. Label synth
 ## Practical labs
 
 - [Lab 1 — Understanding Security Concepts](lab-01-understanding-security-concepts/) — confidentiality, integrity, digital signatures and local backup recovery. Four scripts locally executed; original cloud lab verification pending.
+
+- [Lab 2 — Security Governance and Risk Evaluation](lab-02-security-governance-and-risk-evaluation/) — vendor risk, vulnerability prioritization and Markdown governance reporting. Three scripts locally executed; original cloud lab verification pending.
 
 ## Study materials
 

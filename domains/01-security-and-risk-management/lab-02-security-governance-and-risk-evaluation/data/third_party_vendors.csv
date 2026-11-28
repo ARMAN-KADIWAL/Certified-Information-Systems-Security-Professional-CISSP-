@@ -1,0 +1,6 @@
+vendor_name,security_rating,compliance_score,incident_history,data_access_level,contract_value
+TechCorp Solutions,7.5,85,2,High,500000
+SecureData Inc,9.2,95,0,Medium,250000
+CloudServices Ltd,6.8,78,3,High,750000
+DataProcessor Co,8.1,88,1,Low,150000
+NetworkSystems Inc,7.9,82,1,Medium,300000

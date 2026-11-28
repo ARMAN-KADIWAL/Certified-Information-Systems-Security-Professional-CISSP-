@@ -33,6 +33,7 @@ The folder structure follows the ISC2 exam outline effective April 15, 2024. ISC
 | Lab | Domain | Implementation status |
 |---|---|---|
 | [Lab 1 — Understanding Security Concepts](domains/01-security-and-risk-management/lab-01-understanding-security-concepts/) | 01 · Security and Risk Management | Four scripts locally executed; cloud verification pending |
+| [Lab 2 — Security Governance and Risk Evaluation](domains/01-security-and-risk-management/lab-02-security-governance-and-risk-evaluation/) | 01 · Security and Risk Management | Three scripts locally executed; cloud verification pending |
 
 ## Repository structure
 
