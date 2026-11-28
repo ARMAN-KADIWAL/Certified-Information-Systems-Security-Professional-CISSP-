@@ -19,7 +19,7 @@ The folder structure follows the ISC2 exam outline effective April 15, 2024. ISC
 
 | Domain | Study focus | Status |
 |---|---|---|
-| [01 · Security and Risk Management](domains/01-security-and-risk-management/) | Governance, ethics, policy, risk decisions, business continuity and security awareness. | Planned |
+| [01 · Security and Risk Management](domains/01-security-and-risk-management/) | Governance, ethics, policy, risk decisions, business continuity and security awareness. | In progress |
 | [02 · Asset Security](domains/02-asset-security/) | Information classification, ownership, handling, retention and lifecycle protection. | Planned |
 | [03 · Security Architecture and Engineering](domains/03-security-architecture-and-engineering/) | Secure design, trust boundaries, cryptography and system protection. | Planned |
 | [04 · Communication and Network Security](domains/04-communication-and-network-security/) | Segmentation, secure protocols, network architecture and communications. | Planned |
@@ -27,6 +27,12 @@ The folder structure follows the ISC2 exam outline effective April 15, 2024. ISC
 | [06 · Security Assessment and Testing](domains/06-security-assessment-and-testing/) | Assessment planning, control verification, testing and reporting. | Planned |
 | [07 · Security Operations](domains/07-security-operations/) | Logging, incident response, recovery, operational controls and change management. | Planned |
 | [08 · Software Development Security](domains/08-software-development-security/) | Secure development lifecycle, software risk, code review and security testing. | Planned |
+
+## Practical lab portfolio
+
+| Lab | Domain | Implementation status |
+|---|---|---|
+| [Lab 1 — Understanding Security Concepts](domains/01-security-and-risk-management/lab-01-understanding-security-concepts/) | 01 · Security and Risk Management | Four scripts locally executed; cloud verification pending |
 
 ## Repository structure
 

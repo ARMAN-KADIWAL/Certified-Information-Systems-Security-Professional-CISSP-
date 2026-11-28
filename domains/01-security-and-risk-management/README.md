@@ -1,6 +1,6 @@
 # Domain 01 — Security and Risk Management
 
-**Status: Planned.** This page is a study roadmap, not evidence of completed work.
+**Status: In progress.** One lab implementation is recorded; the full domain is not complete.
 
 ## Learning focus
 
@@ -19,6 +19,10 @@ Use only your own systems or explicitly authorized lab environments. Label synth
 - [ ] Complete an authorized practical exercise or tabletop scenario.
 - [ ] Record observed results, limitations and references.
 - [ ] Review weak areas and update the [progress tracker](../../docs/PROGRESS.md).
+
+## Practical labs
+
+- [Lab 1 — Understanding Security Concepts](lab-01-understanding-security-concepts/) — confidentiality, integrity, digital signatures and local backup recovery. Four scripts locally executed; original cloud lab verification pending.
 
 ## Study materials
 

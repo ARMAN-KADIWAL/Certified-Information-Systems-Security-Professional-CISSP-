@@ -1,0 +1,24 @@
+name: CISSP Lab 01 validation
+on:
+  push:
+    paths:
+      - 'domains/01-security-and-risk-management/lab-01-understanding-security-concepts/**'
+      - '.github/workflows/lab-01-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: 'domains/01-security-and-risk-management/lab-01-understanding-security-concepts'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_security

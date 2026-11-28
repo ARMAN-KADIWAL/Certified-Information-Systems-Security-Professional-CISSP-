@@ -1,0 +1,11 @@
+*.encrypted
+*.decrypted
+*.sig
+*.key
+*.pem
+integrity_db.json
+confidential_data.txt
+document*.txt
+important_contract.txt
+config.txt
+security_demo_*/

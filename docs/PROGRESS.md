@@ -4,7 +4,7 @@
 
 | Domain | Notes | Practical exercise | Review |
 |---|---|---|---|
-| [1 — Security and Risk Management](../domains/01-security-and-risk-management/) | Not recorded | Not recorded | Not recorded |
+| [1 — Security and Risk Management](../domains/01-security-and-risk-management/) | Not recorded | Lab 1 implementation locally executed | Cloud verification pending |
 | [2 — Asset Security](../domains/02-asset-security/) | Not recorded | Not recorded | Not recorded |
 | [3 — Security Architecture and Engineering](../domains/03-security-architecture-and-engineering/) | Not recorded | Not recorded | Not recorded |
 | [4 — Communication and Network Security](../domains/04-communication-and-network-security/) | Not recorded | Not recorded | Not recorded |
@@ -17,6 +17,6 @@
 
 | Date | Domain | Work performed | Evidence / notes | Next step |
 |---|---|---|---|---|
-| — | — | No study session recorded in this repository yet | — | Start documenting actual work |
+| 2026-11-28 | 01 | Lab 1 implementation reconstructed and four scripts executed in isolated Linux | [Lab 1](../domains/01-security-and-risk-management/lab-01-understanding-security-concepts/) | Run on the provided cloud lab and record actual results |
 
 Update entries only when supported by your own work. This tracker measures learning activity, not certification readiness or exam eligibility.
